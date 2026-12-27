@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TOEFL Sanoh</title>
+<meta name="claude:search" content="Complete preparation app for the 2026 TOEFL iBT, from B2 to C1: 45 lessons, recall from memory, quizzes, flashcards, spoken listening practice, writing and speaking tasks, and timed adaptive mock tests with estimated bands. Teal header, study course, vocabulary trainer and exam simulator.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Lessons, recall, quizzes, flashcards and adaptive mock tests for the 2026 TOEFL iBT.">
+<meta name="theme-color" content="#005f6b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-title" content="TOEFL Sanoh">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="head"></header>
+<main id="view" tabindex="-1"></main>
+<nav id="tabs" aria-label="Main navigation">
+  <button data-go="home"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Home</button>
+  <button data-go="lessons"><svg viewBox="0 0 24 24"><path d="M12 6c-2-2-5-2-8-2v14c3 0 6 0 8 2 2-2 5-2 8-2V4c-3 0-6 0-8 2zM12 6v14"/></svg>Lessons</button>
+  <button data-go="cards"><svg viewBox="0 0 24 24"><path d="M4 8h13v12H4zM8 8V4h12v12h-3"/></svg>Cards</button>
+  <button data-go="tests"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M10 2h4"/></svg>Tests</button>
+  <button data-go="results"><svg viewBox="0 0 24 24"><path d="M4 20V11M12 20V4M20 20v-6"/></svg>Results</button>
+</nav>
+<dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="js/bank.js"></script>
+<script src="bank/vocabulary.js"></script>
+<script src="bank/grammar.js"></script>
+<script src="bank/reading.js"></script>
+<script src="bank/listening.js"></script>
+<script src="bank/production.js"></script>
+<script src="js/course.js"></script>
+<script src="course/part1.js"></script>
+<script src="course/part2.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
